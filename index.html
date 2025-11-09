@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Início - Meu Portfólio</title>
+  <meta name="description" content="Portfólio pessoal - páginas separadas (Fundamentos da Programação Web)" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Ícones: apenas para fins visuais, sem uso de frameworks JS -->
+  <script src="https://kit.fontawesome.com/a2e0a6b0f3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Menu de navegação fixo presente em TODAS as páginas (opção A: páginas separadas) -->
+  <header class="topbar">
+    <nav class="menu">
+      <a class="brand" href="index.html" aria-label="Página inicial"><i class="fas fa-code"></i> Meu Portfólio</a>
+      <button id="btnMenu" class="btn-menu" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+      <ul id="navList">
+        <li><a href="sobre.html"><i class="fas fa-user"></i> Sobre mim</a></li>
+        <li><a href="formacao.html"><i class="fas fa-graduation-cap"></i> Formação</a></li>
+        <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfólio</a></li>
+        <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+<!-- Seção introdutória com chamada para navegação -->
+<section class="hero">
+  <div class="hero-text">
+    <h1><i class="fas fa-hand-peace"></i> Bem-vindo!</h1>
+    <p>Este é meu portfólio online. Acesse as seções pelo menu acima.</p>
+    <div class="cta">
+      <a class="btn" href="sobre.html"><i class="fas fa-user"></i> Sobre mim</a>
+      <a class="btn btn-alt" href="portfolio.html"><i class="fas fa-briefcase"></i> Ver Portfólio</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="foto.png" alt="Foto de perfil" />
+  </div>
+</section>
+
+  </main>
+  <footer class="footer">
+    <p>&copy; 2025 — Meu Portfólio. Todos os direitos reservados.</p>
+    <button id="btnTema" class="btn-tema" aria-label="Alternar tema claro/escuro"><i class="fas fa-adjust"></i> Tema</button>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

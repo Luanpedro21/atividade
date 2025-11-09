@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato</title>
+  <meta name="description" content="Portfólio pessoal - páginas separadas (Fundamentos da Programação Web)" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Ícones: apenas para fins visuais, sem uso de frameworks JS -->
+  <script src="https://kit.fontawesome.com/a2e0a6b0f3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Menu de navegação fixo presente em TODAS as páginas (opção A: páginas separadas) -->
+  <header class="topbar">
+    <nav class="menu">
+      <a class="brand" href="index.html" aria-label="Página inicial"><i class="fas fa-code"></i> Meu Portfólio</a>
+      <button id="btnMenu" class="btn-menu" aria-label="Abrir menu"><i class="fas fa-bars"></i></button>
+      <ul id="navList">
+        <li><a href="sobre.html"><i class="fas fa-user"></i> Sobre mim</a></li>
+        <li><a href="formacao.html"><i class="fas fa-graduation-cap"></i> Formação</a></li>
+        <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfólio</a></li>
+        <li><a href="contato.html"><i class="fas fa-envelope"></i> Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container">
+<!-- Página: Contato -->
+<h1><i class="fas fa-envelope"></i> Contato</h1>
+<form id="formContato" class="form">
+  <div class="field">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo" />
+    <small class="erro" id="erroNome"></small>
+  </div>
+
+  <div class="field">
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required placeholder="voce@dominio.com" />
+    <small class="erro" id="erroEmail"></small>
+  </div>
+
+  <div class="field">
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="mensagem" rows="6" required placeholder="Escreva sua mensagem"></textarea>
+    <small class="erro" id="erroMensagem"></small>
+  </div>
+
+  <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Enviar</button>
+  <p class="sucesso" id="msgSucesso" role="status" aria-live="polite" hidden>Mensagem enviada com sucesso!</p>
+</form>
+
+  </main>
+  <footer class="footer">
+    <p>&copy; 2025 — Meu Portfólio. Todos os direitos reservados.</p>
+    <button id="btnTema" class="btn-tema" aria-label="Alternar tema claro/escuro"><i class="fas fa-adjust"></i> Tema</button>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
